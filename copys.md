@@ -1,5 +1,19 @@
 # Copys aprobados (el más nuevo arriba)
 
+## 2026-12-03 · Calefones (IG + FB + TikTok, 21:00, portada 3)
+
+Agua caliente al instante y sin depender de la luz 🔥💧
+
+Calefones a gas RCA de 6, 20 y 26 litros, con regulación de llama y de agua, pantalla digital de temperatura 🌡️, protección contra incendios y dispositivo anticongelante 🛡️. Se encienden a pila 🔋
+
+👉 6 litros: $75
+👉 20 litros: $149
+👉 26 litros: $169
+
+Llévate el tuyo en compraecuador.com o en nuestra tienda 🛒
+
+#CompraEcuador #CalefonesAGas #CalefonRCA
+
 ## 2026-12-03 · Navidad (IG + FB + TikTok)
 
 Los mejores regalos de esta Navidad están en un solo lugar 🎁🎄
