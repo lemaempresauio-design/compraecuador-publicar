@@ -1,5 +1,17 @@
 # Copys aprobados (el más nuevo arriba)
 
+## 2026-12-14 · Navidad cofre de descuentos (IG + FB + TikTok, 21:24, portada 1)
+
+Esta Navidad los regalos vienen con descuento sorpresa 🎁🎄
+
+Del 15 al 27 de diciembre, elige tus productos favoritos 🛒 y antes de pagar toma de la ánfora navideña tu descuento sorpresa 🎟️ para aplicarlo en tus compras.
+
+¿Qué descuento te tocará? 🤔 Ven y descúbrelo ✨
+
+Regala más y paga menos 💸 en nuestra tienda o en compraecuador.com 📍
+
+#CompraEcuador #NavidadEcuador #DescuentoSorpresa
+
 ## 2026-12-03 · Calefones (IG + FB + TikTok, 21:00, portada 3)
 
 Agua caliente al instante y sin depender de la luz 🔥💧
