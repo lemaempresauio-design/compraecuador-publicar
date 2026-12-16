@@ -1,5 +1,17 @@
 # Copys aprobados (el más nuevo arriba)
 
+## 2026-12-15 · JBL Go 5 y Clip 5 (IG + FB + TikTok, 20:45, portada 6)
+
+Pequeños por fuera, potentes por dentro 🔊🔥
+
+🎵 JBL Clip 5: 7 W de potencia, 12 horas de música 🔋, resistente al agua y al polvo 💧 y mosquetón integrado para llevarlo a todas partes 🎒. En negro y azul por solo $65.
+
+🎵 JBL Go 5: 4,8 W, hasta 10 horas con Playtime Boost ⚡, luces personalizables 💡 y protección IP68. En negro, rojo y verde camuflado por solo $54.
+
+El regalo perfecto para esta Navidad 🎁 Encuéntralos en compraecuador.com o en nuestra tienda 🛒
+
+#CompraEcuador #JBL #ParlantesJBL
+
 ## 2026-12-14 · Navidad cofre de descuentos (IG + FB + TikTok, 21:24, portada 1)
 
 Esta Navidad los regalos vienen con descuento sorpresa 🎁🎄
