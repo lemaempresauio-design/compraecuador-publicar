@@ -1,5 +1,17 @@
 # Copys aprobados (el más nuevo arriba)
 
+## 2026-12-17 · JBL Grip (IG + FB + TikTok, portada 12 = «por tan solo $89» con logo JBL GRIP)
+
+Sube el volumen a donde vayas 🔊🎶
+
+Te presentamos el JBL Grip, el parlante diseñado para seguir el ritmo 🎵 Resistente al agua y al polvo IP68 💧, soporta caídas de hasta 1 metro 💪, tiene luz ambiental 💡 y AI Sound Boost para un sonido de mejor calidad 🔥
+
+Disponible en 4 colores: blanco, azul, negro y rojo 🤍💙🖤❤️ por solo $89 🛒
+
+Encuéntralo en compraecuador.com o en nuestra tienda 📍
+
+#CompraEcuador #JBL #JBLGrip
+
 ## 2026-12-15 · JBL Go 5 y Clip 5 (IG + FB + TikTok, 20:45, portada 6)
 
 Pequeños por fuera, potentes por dentro 🔊🔥
