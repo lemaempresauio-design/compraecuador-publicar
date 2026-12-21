@@ -1,5 +1,19 @@
 # Copys aprobados (el más nuevo arriba)
 
+## 2026-12-21 · JBL PartyBox 130 (IG + FB + TikTok, 16:20, portada 3 con tarjeta negra, Metricool 479332385)
+
+¡Si vas a armar una fiesta, que se escuche de verdad! 🔊🎉
+
+El JBL PartyBox 130 tiene 200 watts de potencia 🔥, graves envolventes y un show de luces 💡 para ambientar tus celebraciones. Hasta 15 horas de reproducción 🔋, AI Sound Boost, resistencia a salpicaduras 💦 y entradas para micrófono y guitarra 🎤🎸, ideal para tus noches de karaoke.
+
+Batería recargable y 1 año de garantía ✅
+
+Llévatelo por tan solo $459 en efectivo o transferencia 💵
+
+Esta Navidad, enciende la fiesta con JBL y CompraEcuador 🎄✨ Encuéntralo en compraecuador.com o en nuestra tienda 📍
+
+#CompraEcuador #JBLPartyBox130 #JBL #NavidadEcuador
+
 ## 2026-12-17 · JBL Grip (IG + FB + TikTok, portada 12 = «por tan solo $89» con logo JBL GRIP)
 
 Sube el volumen a donde vayas 🔊🎶
